@@ -1,0 +1,13 @@
+streamlit
+pypdf
+python-dotenv
+langchain-core
+langchain-text-splitters
+langchain-community
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+# LLM provider (install the one you use; Claude is the default)
+langchain-anthropic
+langchain-openai
+langchain-google-genai
